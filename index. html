@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Orange Star Line</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #ff6f00;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ff6f00;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                        url('https://images.unsplash.com/photo-1509395176047-4a66953fd231');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 120px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+        }
+
+        .section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            width: 260px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            color: #ff6f00;
+        }
+
+        .contact input,
+        .contact textarea {
+            width: 80%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        .contact button {
+            padding: 10px 20px;
+            background-color: #ff6f00;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .contact button:hover {
+            background-color: #e65100;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Orange Star Line</h1>
+    <p>Building the Future • Honoring Maritime Heritage</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#fleet">Our Ships</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+    <h1>Steamship Specialists</h1>
+    <p>Experts in Ship Building, Scrapping, Passenger & Cargo Steamships</p>
+</section>
+
+<section class="section" id="services">
+    <h2>Our Services</h2>
+    <div class="cards">
+
+        <div class="card">
+            <h3>Ship Building</h3>
+            <p>Designing and constructing high-quality passenger and cargo steamships.</p>
+        </div>
+
+        <div class="card">
+            <h3>Ship Scrapping</h3>
+            <p>Safe and environmentally responsible dismantling of old vessels.</p>
+        </div>
+
+        <div class="card">
+            <h3>Steamship Restoration</h3>
+            <p>Restoring classic steamships to preserve maritime history.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section" id="fleet">
+    <h2>Featured Ships</h2>
+    <div class="cards">
+
+        <div class="card">
+            <h3>SS Gandiv</h3>
+            <p>Luxury Passenger Steamship</p>
+        </div>
+
+        <div class="card">
+            <h3>SS Cargotanic</h3>
+            <p>Heavy Cargo Steam Vessel</p>
+        </div>
+
+        <div class="card">
+            <h3>SS Lustanica</h3>
+            <p>Classic Restored Steamship</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <h2>Contact Orange Star Line</h2>
+    <div class="contact">
+        <form>
+            <input type="text" placeholder="Your Name" required><br>
+            <input type="email" placeholder="Your Email" required><br>
+            <textarea rows="4" placeholder="Your Message" required></textarea><br>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Orange Star Line | Steamship Engineering & Maritime Services</p>
+</footer>
+
+</body>
+</html>
